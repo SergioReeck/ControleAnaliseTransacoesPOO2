@@ -1,0 +1,14 @@
+D:\Documents\ProjetoDio\ControleAnaliseTransacoesPOO2\bin\Debug\net9.0\ControleAnaliseTransacoesPOO2.exe
+D:\Documents\ProjetoDio\ControleAnaliseTransacoesPOO2\bin\Debug\net9.0\ControleAnaliseTransacoesPOO2.deps.json
+D:\Documents\ProjetoDio\ControleAnaliseTransacoesPOO2\bin\Debug\net9.0\ControleAnaliseTransacoesPOO2.runtimeconfig.json
+D:\Documents\ProjetoDio\ControleAnaliseTransacoesPOO2\bin\Debug\net9.0\ControleAnaliseTransacoesPOO2.dll
+D:\Documents\ProjetoDio\ControleAnaliseTransacoesPOO2\bin\Debug\net9.0\ControleAnaliseTransacoesPOO2.pdb
+D:\Documents\ProjetoDio\ControleAnaliseTransacoesPOO2\obj\Debug\net9.0\ControleAnaliseTransacoesPOO2.GeneratedMSBuildEditorConfig.editorconfig
+D:\Documents\ProjetoDio\ControleAnaliseTransacoesPOO2\obj\Debug\net9.0\ControleAnaliseTransacoesPOO2.AssemblyInfoInputs.cache
+D:\Documents\ProjetoDio\ControleAnaliseTransacoesPOO2\obj\Debug\net9.0\ControleAnaliseTransacoesPOO2.AssemblyInfo.cs
+D:\Documents\ProjetoDio\ControleAnaliseTransacoesPOO2\obj\Debug\net9.0\ControleAnaliseTransacoesPOO2.csproj.CoreCompileInputs.cache
+D:\Documents\ProjetoDio\ControleAnaliseTransacoesPOO2\obj\Debug\net9.0\ControleAnaliseTransacoesPOO2.dll
+D:\Documents\ProjetoDio\ControleAnaliseTransacoesPOO2\obj\Debug\net9.0\refint\ControleAnaliseTransacoesPOO2.dll
+D:\Documents\ProjetoDio\ControleAnaliseTransacoesPOO2\obj\Debug\net9.0\ControleAnaliseTransacoesPOO2.pdb
+D:\Documents\ProjetoDio\ControleAnaliseTransacoesPOO2\obj\Debug\net9.0\ControleAnaliseTransacoesPOO2.genruntimeconfig.cache
+D:\Documents\ProjetoDio\ControleAnaliseTransacoesPOO2\obj\Debug\net9.0\ref\ControleAnaliseTransacoesPOO2.dll
